@@ -2,24 +2,32 @@
 
 ## 0.3.7-beta - 2026-12-07
 
-### Network renderer
-- Cast service: MediaSession with remote volume (VolumeProvider 0-100): hardware keys and the system volume panel control the renderer with any app in front; fallback that redirects the phone media volume to the renderer
-- Vol −/+ actions and volume level in the cast notification
-- Volume polling also while connected and idle; single-thumb volume slider
-- Renderer EQ state computed also on idle connections (EQ label)
-- Vovofox AP-05S: device volume through its WebSocket API (live value from the status notification); automatic recovery of upmpdcli "Action Failed" (501) by switching input and back, then retry; no automatic volume changes
-- Known firmware limit: the Vovofox UPnP screen volume bar does not follow network volume changes
+### Renderer volume in the background
+- Phone volume keys and Android's volume panel control the UPnP/DLNA renderer volume while casting, with any app in front (MediaSession with remote volume, like Chromecast apps)
+- Fallback: if another app takes the keys, the phone media volume change is redirected to the renderer and the phone volume restored
+- Vol −/+ buttons and current level in the cast notification
+- Volume read from the renderer every 3 s also while connected and idle: the slider follows the device knob/remote/web page
+- Single-thumb volume slider
 
 ### Other apps' audio to the renderer (Android 10+)
-- Switch in the renderer dialog: playback capture → renderer, with the RoomEQ FIR or pass-through (unity FIR) without one
-- "Close" renamed "Hide (keeps casting)"; clearer "no FIR" note
+- Switch "Audio of other apps → this renderer" in the renderer dialog: playback capture → player → renderer
+- With a RoomEQ correction the audio is corrected; without one (no FIR, switch off, Pre DSP correcting) it is passed through unchanged (unity FIR)
+- A capture already running towards the phone is moved to the renderer when the switch is turned on
+- "Close" renamed "Hide (keeps casting)"; "no FIR" note no longer looks like an error
+- EQ/PRE label computed also on idle connections
 
 ### System-wide correction
-- Automatic start with the player in Corrected + RoomEQ (once per app start, only when set up; respects a manual turn-off)
-- Low-latency switch always enabled, restarts the running correction; visible disabled-state colours for switches
+- Automatic start with the player in Corrected + RoomEQ (once per app start, only when set up; a manual turn-off or a refused consent disables it until turned on again)
+- Low-latency switch always enabled, restarts a running correction; visible disabled-state colours for all audio-settings switches
+
+### Vovofox AP-05S
+- Device volume (knob) through its WebSocket API, live value from its status notification
+- Automatic recovery of upmpdcli "Action Failed" (501) by switching input away and back to UPnP, then retry
+- No automatic volume changes on connect
+- Known firmware limit: the UPnP screen volume bar does not follow network volume changes
 
 ### RoomEQ
-- Presets store and reload the stereo L/R FIR; invalid or missing FIR is not applied; clearing presets deletes their FIR files
+- Presets store and reload their stereo L/R FIR; missing or invalid FIR is not applied; clearing presets deletes their FIR files
 - Advanced per-band aggressiveness stored in the profile metadata; up to 65536 taps on the mono path
 
 ### UI

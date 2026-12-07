@@ -16,21 +16,26 @@ AutoRoomEQ Player is an Android audio player focused on high-quality playback, D
 
 ## What's new in Beta 0.3.7
 
-### Network renderer volume
-- **Volume keys control the renderer even with another app in front** (and Android's volume panel), plus **Vol −/+ buttons in the cast notification**
-- The slider follows the device's own knob/remote, also when nothing is playing
-- Vovofox AP-05S: the app moves the **real device volume** and automatically recovers a renderer that refuses commands
+### Network player volume from anywhere
+- While casting to a UPnP/DLNA renderer, the **phone volume keys control the renderer even with the app in the background** or another app on screen (like a Chromecast)
+- **Vol −/+ buttons and the current level in the cast notification**
+- **Two-way sync**: the app's slider follows the device's own knob, remote or web page, also when nothing is playing
 
-### Other apps' audio to the renderer (Android 10+)
-- New switch in the renderer dialog: **other apps' audio → this renderer**, corrected with RoomEQ or unchanged (pass-through) without a filter
-- "Close" is now **"Hide (keeps casting)"**
+### Any app's audio to the network player, with or without correction (Android 10+)
+- New switch in the renderer dialog: **audio of other apps → this renderer** (RexTube, YouTube, Deezer, Prime Video…)
+- With RoomEQ it arrives **corrected**; **without a correction it goes through unchanged**, so the network player works as the phone's speaker
+- "Close" is now **"Hide (keeps casting)"**: closing the dialog never stops the music
 
 ### System-wide correction
-- **Starts by itself** with the player in Corrected mode + RoomEQ (one tap for Android's consent); stays off if you turn it off
-- **Low latency (video)** can be changed at any time, with a clearly visible state
+- **Starts by itself** when the player is in Corrected mode with RoomEQ (one tap for Android's consent); stays off if you turn it off
+- **Low latency (video)** can be changed at any time, with a clearly visible on/off state
+
+### Network streamers
+- Vovofox AP-05S: the app moves the **real device volume** and **automatically unblocks** a streamer that refuses commands
+- EQ / PRE label right also when connecting with nothing in the queue
 
 ### RoomEQ presets
-- Presets keep and reload their stereo FIR; a preset without a valid filter is not applied
+- Each preset keeps and reloads its own stereo filter; a preset without a valid filter is not applied
 
 ## Main features
 - UPnP renderer mode
