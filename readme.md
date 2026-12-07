@@ -1,7 +1,7 @@
-# AutoRoomEQ Player - Beta 0.3.6
+# AutoRoomEQ Player - Beta 0.3.7
 
-[![Version](https://img.shields.io/badge/version-0.3.6--beta-orange)](https://github.com/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/releases/tag/v0.3.6-beta)
-[![Downloads 0.3.6](https://img.shields.io/github/downloads/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/v0.3.6-beta/total?label=0.3.6%20downloads)](https://github.com/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/releases/download/v0.3.6-beta/AutoRoomEQPlayer-0.3.6-beta.apk)
+[![Version](https://img.shields.io/badge/version-0.3.7--beta-orange)](https://github.com/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/releases/tag/v0.3.7-beta)
+[![Downloads 0.3.7](https://img.shields.io/github/downloads/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/v0.3.7-beta/total?label=0.3.7%20downloads)](https://github.com/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/releases/download/v0.3.7-beta/AutoRoomEQPlayer-0.3.7-beta.apk)
 [![Total downloads](https://img.shields.io/github/downloads/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/total?label=total%20downloads)](https://github.com/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/releases)
 
 AutoRoomEQ Player is an Android audio player focused on high-quality playback, DSP correction, USB DAC use, UPnP playback and browser-based control.
@@ -11,35 +11,26 @@ AutoRoomEQ Player is an Android audio player focused on high-quality playback, D
 > **Taking part in this beta includes anonymous usage statistics.** The beta is a testing programme: the app sends anonymous numbers once a week (see [Privacy](#privacy)) so the features can be tuned on real devices. The app asks you to confirm on first launch and you can withdraw at any time from Home, which also deletes what was sent. If you don't want to share any statistics, please wait for the stable release.
 
 1. **Before downloading**, open the [Beta feedback form](https://github.com/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/issues/new?template=beta-feedback.yml) and fill in **Section 1: device model and Android version**.
-2. [Download the 0.3.6 beta APK](https://github.com/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/releases/download/v0.3.6-beta/AutoRoomEQPlayer-0.3.6-beta.apk) and install it.
+2. [Download the 0.3.7 beta APK](https://github.com/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/releases/download/v0.3.7-beta/AutoRoomEQPlayer-0.3.7-beta.apk) and install it.
 3. Use the app, then complete the same form: what worked, **the problems you found** (a list of typical problems is provided) and **your suggestions**.
 
-## What's new in Beta 0.3.6
+## What's new in Beta 0.3.7
 
-### Streamer mode
-- **An old phone + a USB DAC become a hi-fi streamer**: full-screen landscape player, screen always on, AutoRoomEQ can be the phone's **Home app** so it starts by itself
-- **Analogue VU meters** (blue backlit or studio cream) after 20 s without touches, following what you hear
-- **Radio, Library, Network and Correction** as big-button pages inside the streamer; one volume control (DAC or Android)
+### Network renderer volume
+- **Volume keys control the renderer even with another app in front** (and Android's volume panel), plus **Vol −/+ buttons in the cast notification**
+- The slider follows the device's own knob/remote, also when nothing is playing
+- Vovofox AP-05S: the app moves the **real device volume** and automatically recovers a renderer that refuses commands
 
-### Correction for the other apps (Android 10+)
-- The RoomEQ filter also corrects **other apps** (YouTube Music, Deezer, Prime Video…), with a **low-latency** mode that keeps audio and video in sync
-- One-time guided setup **without a PC**; apps that forbid capture play unchanged
+### Other apps' audio to the renderer (Android 10+)
+- New switch in the renderer dialog: **other apps' audio → this renderer**, corrected with RoomEQ or unchanged (pass-through) without a filter
+- "Close" is now **"Hide (keeps casting)"**
 
-### Play on network devices
-- **Send the track or playlist to a UPnP/DLNA renderer** (OpenHome or UPnP AV); with RoomEQ, local files arrive **already corrected**
+### System-wide correction
+- **Starts by itself** with the player in Corrected mode + RoomEQ (one tap for Android's consent); stays off if you turn it off
+- **Low latency (video)** can be changed at any time, with a clearly visible state
 
-### Android 7 and older phones
-- Minimum Android **7.0**, 32-bit ARM phones too
-- USB DACs on phones without direct USB transfers play through Android's USB route instead of failing
-- Web radio: AAC radios no longer hang on Android 7, steadier playback on slow phones
-
-### Web remote: the whole app from the browser
-- The remote page now has **the same commands as the app**: the 8 **radio memories** (play, save, clear), **play all / shuffle** of any library view, the **queue**, your **playlists**
-- **Audio settings** (ReplayGain, upsampling, crossfeed, sleep timer), **Play on UPnP device** with volume and RoomEQ correction
-- Track tools (quality check, lyrics and offset, cover, download), Music ID and Flow suggestions, radio buffer and minimum bitrate, downloads, DSD DoP, library sharing, raw PCM, save DSP preset
-
-### App colour
-- **System** (Material You, Android 12+), Teal, Amber, Blue, Burgundy or Green: accent and backgrounds of player and streamer together
+### RoomEQ presets
+- Presets keep and reload their stereo FIR; a preset without a valid filter is not applied
 
 ## Main features
 - UPnP renderer mode
@@ -62,13 +53,13 @@ AutoRoomEQ Player is an Android audio player focused on high-quality playback, D
 
 ## Validation
 - APK minified and obfuscated with R8, resource shrinking enabled
-- SHA-256: 4EAC0C37546957D5BD813A7CB923C20F2ED6221A3515D401D0A7124EA91BCFC6
+- SHA-256: 194C19E2073F29175A343D37B4CBE42D778A9CB2B409E7EFEEE4BFB8AB54C0FE
 - Wider device testing: please help with the [feedback form](https://github.com/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/issues/new?template=beta-feedback.yml)
 
 ## Download
 **[Download the latest APK](https://github.com/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/releases/latest/download/AutoRoomEQPlayer-beta.apk)** (always the newest version)
 
-[Download AutoRoomEQ Player 0.3.6 Beta APK](https://github.com/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/releases/download/v0.3.6-beta/AutoRoomEQPlayer-0.3.6-beta.apk)
+[Download AutoRoomEQ Player 0.3.7 Beta APK](https://github.com/Rexxus69/AutoRoomEQ-Player-Beta-0.3.0/releases/download/v0.3.7-beta/AutoRoomEQPlayer-0.3.7-beta.apk)
 
 The Remote works on the same local network as the player. The app displays current URLs because local IP addresses can change. If Android reports a signature conflict with a previous beta, uninstall the previous build before installing this APK.
 

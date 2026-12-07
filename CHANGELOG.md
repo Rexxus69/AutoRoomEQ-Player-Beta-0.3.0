@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.3.7-beta - 2026-12-07
+
+### Network renderer
+- Cast service: MediaSession with remote volume (VolumeProvider 0-100): hardware keys and the system volume panel control the renderer with any app in front; fallback that redirects the phone media volume to the renderer
+- Vol −/+ actions and volume level in the cast notification
+- Volume polling also while connected and idle; single-thumb volume slider
+- Renderer EQ state computed also on idle connections (EQ label)
+- Vovofox AP-05S: device volume through its WebSocket API (live value from the status notification); automatic recovery of upmpdcli "Action Failed" (501) by switching input and back, then retry; no automatic volume changes
+- Known firmware limit: the Vovofox UPnP screen volume bar does not follow network volume changes
+
+### Other apps' audio to the renderer (Android 10+)
+- Switch in the renderer dialog: playback capture → renderer, with the RoomEQ FIR or pass-through (unity FIR) without one
+- "Close" renamed "Hide (keeps casting)"; clearer "no FIR" note
+
+### System-wide correction
+- Automatic start with the player in Corrected + RoomEQ (once per app start, only when set up; respects a manual turn-off)
+- Low-latency switch always enabled, restarts the running correction; visible disabled-state colours for switches
+
+### RoomEQ
+- Presets store and reload the stereo L/R FIR; invalid or missing FIR is not applied; clearing presets deletes their FIR files
+- Advanced per-band aggressiveness stored in the profile metadata; up to 65536 taps on the mono path
+
+### UI
+- New texts translated (EN/IT/DE/FR)
+
 ## 0.3.6-beta - 2026-11-24
 
 ### Streamer mode
