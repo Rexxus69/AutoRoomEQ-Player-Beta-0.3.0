@@ -22,7 +22,7 @@ AutoRoomEQ Player is an Android audio player focused on high-quality playback, D
 - **Two-way sync**: the app's slider follows the device's own knob, remote or web page, also when nothing is playing
 
 ### Any app's audio to the network player, with or without correction (Android 10+)
-- New switch in the renderer dialog: **audio of other apps → this renderer** (RexTube, YouTube, Deezer, Prime Video…)
+- New switch in the renderer dialog: **audio of other apps → this renderer** (YouTube, Deezer, Prime Video…)
 - With RoomEQ it arrives **corrected**; **without a correction it goes through unchanged**, so the network player works as the phone's speaker
 - "Close" is now **"Hide (keeps casting)"**: closing the dialog never stops the music
 
