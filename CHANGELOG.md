@@ -1,5 +1,46 @@
 # Changelog
 
+## 0.3.8-beta - 2026-12-29
+
+### Headphones
+- Built-in profiles rebuilt from AutoEq measurements: 24 of 25 had wrong values. An invented profile is replaced automatically; if you had edited it, your version stays as "Preset you changed". 7Hz Dihexa removed (no AutoEq measurement)
+- Online index: all 8,850 measurements (5,057 before), recommended measurement first
+- Internal EQ computed from the measured (raw) curve towards the original target. Targets: AutoEq's choice or original Harman (in-ears). The former JM-1, IEF and Neutral targets were removed
+- Bass (-9…+6 dB) and treble (-6…+6 dB) sliders, valid for every headphone
+- Search box no longer loses or swaps letters when typing fast
+
+### Room EQ
+- Measurements stored with their filter: "Use this measurement" and "Recalculate without measuring". Measurements of older corrections are recovered from the recordings still on the phone, when possible
+- Before / after / target graph (average, left, right) with touch readout
+- Sweep: interruptions, late outputs (Bluetooth included) and microphone clipping are detected; the sweep is repeated or refused with an explanation
+- Filters converted to the track sample rate with a windowed-sinc converter: 0.00 dB of error (up to 5.2 dB before with minimum phase)
+- Left/right balance computed on the level after the filters; no boost below the natural low-frequency limit of the speaker
+- Native FIR engine: exact also with left and right filters of different length
+
+### Playback
+- USB DAC: the end of the tracks is no longer lost (7.7 s with MP3), pause and resume at the exact point
+- USB DAC: real bus speed read from the phone (cheap adapters stayed silent), conversion to a rate the DAC accepts, automatic resume after a DAC stall
+- Gapless tracks, also inside single-file albums with CUE; pause between different sample rates from 0.8 to 0.05 s (Android output)
+- No silence when turning the correction on, changing filter or level; gradual volume, ReplayGain and headphone EQ changes
+- FLAC seek went to twice the requested point: fixed
+- Web radio: reconnects after a closed connection, a stalled network or a Wi-Fi drop
+- Unplugging the headphones pauses the music; audio focus and phone calls handled as Android asks
+- "Open with" from a file manager plays the chosen track
+
+### Network
+- Media renderer (DMR): end of track, next track, seek, real position and duration, unreachable server
+- Casting: no unexplained pauses when loading a correction, no empty first track, music back to the phone (paused, same point) when the renderer is switched off
+
+### UI
+- Black screen after two quick taps on the back arrow and the X: fixed
+- App closing at the first playback from the web remote: fixed
+- More readable greys and sliders; measurement and radio messages in English, Italian, French and German
+- "Credits and open source licences" page
+
+### Beta statistics (opt-in)
+- After you accept the new text, the first report is sent at once, then when you leave the app and every hour if there is something new. Testers who accepted the weekly text stay weekly
+- Errors counted once instead of every 30 s
+
 ## 0.3.7-beta - 2026-12-07
 
 ### Renderer volume in the background
