@@ -3,8 +3,8 @@
 ## 0.3.8-beta - 2026-12-29
 
 ### Headphones
-- Built-in profiles rebuilt from AutoEq measurements: 24 of 25 had wrong values. An invented profile is replaced automatically; if you had edited it, your version stays as "Preset you changed". 7Hz Dihexa removed (no AutoEq measurement)
-- Online index: all 8,850 measurements (5,057 before), recommended measurement first
+- Built-in profiles rebuilt from AutoEq measurements (24 models), updated automatically; if you had edited one, your version stays as "Preset you changed". 7Hz Dihexa removed (no AutoEq measurement)
+- Online index: all 8,850 measurements, recommended measurement first
 - Internal EQ computed from the measured (raw) curve towards the original target. Targets: AutoEq's choice or original Harman (in-ears). The former JM-1, IEF and Neutral targets were removed
 - Bass (-9…+6 dB) and treble (-6…+6 dB) sliders, valid for every headphone
 - Search box no longer loses or swaps letters when typing fast

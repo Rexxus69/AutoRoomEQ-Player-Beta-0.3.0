@@ -17,8 +17,8 @@ AutoRoomEQ Player is an Android audio player focused on high-quality playback, D
 ## What's new in Beta 0.3.8
 
 ### Headphone correction, redone
-- 24 of the 25 built-in profiles had wrong values: they are now computed from **real AutoEq measurements** (24 models; the 7Hz Dihexa is gone because AutoEq has no measurement of it)
-- Online search now sees **all the 8,850 AutoEq measurements** (it saw 5,057: oratory1990 and crinacle were missing), with the recommended one first
+- The 24 built-in profiles are now computed from **AutoEq measurements** and update by themselves
+- Online search covers **all the 8,850 AutoEq measurements**, oratory1990 and crinacle included, with the recommended one first
 - **Bass and treble** sliders for your own taste, on top of any headphone correction
 
 ### Room EQ: saved measurements and graph
